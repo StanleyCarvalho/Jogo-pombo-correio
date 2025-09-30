@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pombo Correio Militar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container-principal">
+        <h1 id="titulo-jogo">Pombo Correio Militar</h1>
+        <div id="placar">
+            <div>Pontuação: <span id="pontuacao">0</span></div>
+            <div>Nível: <span id="nivel">1</span></div>
+        </div>
+        <button id="botao-iniciar">Iniciar Jogo</button>
+    </div>
+
+    <div id="area-do-jogo">
+        <!-- Fundo do jogo (parallax) -->
+        <div id="fundo-jogo"></div>
+        <!-- Pássaro -->
+        <img id="passaro" src="assets/img/passaro.png" alt="Pássaro">
+    </div>
+
+    <!-- Tela de game over -->
+    <div id="game-over">
+        <h2>Fim de Jogo</h2>
+        <p>Pontuação: <span id="pontuacao-final">0</span></p>
+        <button id="botao-reiniciar">Reiniciar</button>
+    </div>
+
+    <!-- Medalha -->
+    <div id="medalha">
+        <img src="assets/img/medalha.png" alt="Medalha">
+        <p>Novo Record!</p>
+        <button onclick="fecharMedalha()">Fechar</button>
+    </div>
+
+    <script src="script.js"></script>
+
+   <footer class="rodape">
+    &copy; 2025 <a href="https://github.com/StanleyCarvalho" target="_blank" rel="noopener noreferrer">
+        Github Stanley
+    </a>. O jogo foi desenvolvido pelo Stanley .
+</footer>
+
+
+</body>
+</html>
